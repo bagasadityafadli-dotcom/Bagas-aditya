@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StreetStyle - Toko Online</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap');
+        body { font-family: 'Inter', sans-serif; }
+        .product-card:hover img { transform: scale(1.05); }
+    </style>
+</head>
+<body class="bg-gray-100">
+
+    <nav class="bg-black text-white py-4 sticky top-0 z-50">
+        <div class="container mx-auto px-6 flex justify-between items-center">
+            <h1 class="text-2xl font-extrabold tracking-tighter">STREET<span class="text-yellow-400">GEAR</span></h1>
+            <div class="space-x-6 text-sm font-medium">
+                <a href="#produk" class="hover:text-yellow-400">Produk</a>
+                <a href="#pesan" class="hover:text-yellow-400">Pesan Sekarang</a>
+            </div>
+        </div>
+    </nav>
+
+    <header class="bg-zinc-900 text-white py-16 px-6 text-center">
+        <h2 class="text-4xl md:text-6xl font-extrabold mb-4 uppercase">Urban Essentials</h2>
+        <p class="text-gray-400 max-w-2xl mx-auto">Koleksi terpilih untuk gaya hidup urban yang dinamis dan berani.</p>
+    </header>
+
+    <section id="produk" class="container mx-auto px-6 py-16">
+        <h3 class="text-3xl font-bold mb-10 border-l-4 border-yellow-400 pl-4">KATALOG PRODUK</h3>
+        
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-10">
+            <div class="product-card bg-white rounded-xl shadow-lg overflow-hidden group">
+                <div class="overflow-hidden bg-gray-200">
+                    <img src="https://i.ibb.co/LzdYmXp/dedd3d8f3ec58659e569f95cbdcb027f.jpg" alt="Black Hoodie" class="w-full h-80 object-cover transition duration-500">
+                </div>
+                <div class="p-6">
+                    <h4 class="text-xl font-bold mb-2">Essential Black Hoodie</h4>
+                    <p class="text-gray-600 text-sm mb-4">Hoodie katun premium dengan potongan oversize yang nyaman untuk cuaca dingin maupun harian.</p>
+                    <p class="text-2xl font-extrabold text-black">Rp 299.000</p>
+                </div>
+            </div>
+
+            <div class="product-card bg-white rounded-xl shadow-lg overflow-hidden group">
+                <div class="overflow-hidden bg-gray-200">
+                    <img src="https://i.ibb.co/VmxM6fN/ed0979c7e6af5b554b5144f975a22ada.jpg" alt="Windbreaker" class="w-full h-80 object-cover transition duration-500">
+                </div>
+                <div class="p-6">
+                    <h4 class="text-xl font-bold mb-2">Technical Windbreaker</h4>
+                    <p class="text-gray-600 text-sm mb-4">Jaket tahan angin dengan material breathable dan detail zipper waterproof. Cocok untuk outdoor.</p>
+                    <p class="text-2xl font-extrabold text-black">Rp 450.000</p>
+                </div>
+            </div>
+
+            <div class="product-card bg-white rounded-xl shadow-lg overflow-hidden group">
+                <div class="overflow-hidden bg-gray-200">
+                    <img src="https://i.ibb.co/K50f9fH/507c11dd5cae613163d93dc9ceb82305.jpg" alt="Sneakers" class="w-full h-80 object-cover transition duration-500">
+                </div>
+                <div class="p-6">
+                    <h4 class="text-xl font-bold mb-2">Hyper-Boost Sneakers</h4>
+                    <p class="text-gray-600 text-sm mb-4">Sneakers futuristik dengan sol tebal yang empuk. Kombinasi warna putih dan navy yang sporty.</p>
+                    <p class="text-2xl font-extrabold text-black">Rp 789.000</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="pesan" class="bg-zinc-900 py-16 px-6">
+        <div class="container mx-auto max-w-3xl bg-white p-8 md:p-12 rounded-2xl shadow-2xl">
+            <h3 class="text-3xl font-bold mb-2 text-center text-zinc-900">FORM PEMESANAN</h3>
+            <p class="text-center text-gray-500 mb-8">Lengkapi data di bawah ini untuk memesan produk favoritmu.</p>
+            
+            <form action="#" class="space-y-6">
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <div>
+                        <label class="block text-sm font-bold mb-2">Nama Lengkap</label>
+                        <input type="text" placeholder="Contoh: Budi Santoso" class="w-full p-3 border-2 border-gray-100 rounded-lg focus:border-yellow-400 outline-none transition">
+                    </div>
+                    <div>
+                        <label class="block text-sm font-bold mb-2">Nomor WhatsApp</label>
+                        <input type="tel" placeholder="0812xxxx" class="w-full p-3 border-2 border-gray-100 rounded-lg focus:border-yellow-400 outline-none transition">
+                    </div>
+                </div>
+
+                <div>
+                    <label class="block text-sm font-bold mb-2">Pilih Produk</label>
+                    <select class="w-full p-3 border-2 border-gray-100 rounded-lg focus:border-yellow-400 outline-none transition">
+                        <option>Essential Black Hoodie - Rp 299k</option>
+                        <option>Technical Windbreaker - Rp 450k</option>
+                        <option>Hyper-Boost Sneakers - Rp 789k</option>
+                    </select>
+                </div>
+
+                <div>
+                    <label class="block text-sm font-bold mb-2">Alamat Lengkap</label>
+                    <textarea rows="4" placeholder="Tuliskan alamat pengiriman secara lengkap..." class="w-full p-3 border-2 border-gray-100 rounded-lg focus:border-yellow-400 outline-none transition"></textarea>
+                </div>
+
+                <button type="submit" class="w-full bg-yellow-400 hover:bg-yellow-500 text-black font-extrabold py-4 rounded-lg shadow-lg uppercase transition">
+                    Kirim Pesanan ke WhatsApp
+                </button>
+            </form>
+        </div>
+    </section>
+
+    <footer class="bg-black text-gray-500 py-10 text-center">
+        <p>&copy; 2026 StreetGear Online Store. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
